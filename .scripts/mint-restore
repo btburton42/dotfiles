@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+MINT_DIR="$HOME/.config/mint"
+
+if [ -f "$MINT_DIR/cinnamon.dconf" ]; then
+  echo "Restoring Cinnamon dconf settings..."
+  dconf load /org/cinnamon/ < "$MINT_DIR/cinnamon.dconf"
+fi
+
+if [ -f "$MINT_DIR/flatpaks.txt" ] && command -v flatpak >/dev/null 2>&1; then
+  echo "Installing Flatpak apps from $MINT_DIR/flatpaks.txt..."
+  while IFS= read -r app; do
+    [ -z "$app" ] && continue
+    flatpak info "$app" >/dev/null 2>&1 || flatpak install -y flathub "$app"
+  done < "$MINT_DIR/flatpaks.txt"
+fi
+
+echo "Done. To apply /etc system tweaks, run: sudo ~/.scripts/mint-apply-system"

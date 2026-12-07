@@ -1,0 +1,7 @@
+[init]
+	defaultBranch = main
+[user]
+	name = Tyler Burton
+	email = btburton42@gmail.com
+[core]
+	editor = nano

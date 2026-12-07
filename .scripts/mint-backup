@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+MINT_DIR="$HOME/.config/mint"
+mkdir -p \
+  "$MINT_DIR/etc/systemd/logind.conf.d" \
+  "$MINT_DIR/etc/udev/rules.d" \
+  "$MINT_DIR/etc/default/grub.d" \
+  "$MINT_DIR/etc/polkit-1/rules.d"
+
+echo "Exporting Cinnamon dconf settings..."
+dconf dump /org/cinnamon/ > "$MINT_DIR/cinnamon.dconf"
+
+echo "Exporting Flatpak app list..."
+flatpak list --app --columns=application | sort > "$MINT_DIR/flatpaks.txt"
+
+echo "Mirroring readable /etc configs..."
+cp /etc/systemd/sleep.conf "$MINT_DIR/etc/systemd/sleep.conf"
+[ -f /etc/systemd/logind.conf.d/lid.conf ] && cp /etc/systemd/logind.conf.d/lid.conf "$MINT_DIR/etc/systemd/logind.conf.d/lid.conf"
+[ -f /etc/udev/rules.d/70-uinput.rules ] && cp /etc/udev/rules.d/70-uinput.rules "$MINT_DIR/etc/udev/rules.d/70-uinput.rules"
+[ -f /etc/default/grub.d/99-mint-hibernate.cfg ] && cp /etc/default/grub.d/99-mint-hibernate.cfg "$MINT_DIR/etc/default/grub.d/99-mint-hibernate.cfg"
+
+if [ -r /etc/polkit-1/rules.d ]; then
+  cp /etc/polkit-1/rules.d/*.rules "$MINT_DIR/etc/polkit-1/rules.d/" 2>/dev/null || true
+else
+  echo "Note: /etc/polkit-1/rules.d requires root to back up (run with sudo or copy manually)."
+fi
+
+echo "Done. Review with: config status"

@@ -1,0 +1,7 @@
+{
+    "python.analysis.typeCheckingMode": "standard",
+    "python.terminal.useEnvFile": "enable",
+    "files.autoSave": "afterDelay",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "oaicopilot.baseUrl": "https://api.synthetic.new/openai/v1"
+}

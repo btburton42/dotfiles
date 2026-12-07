@@ -1,0 +1,116 @@
+[/]
+alttab-switcher-delay=100
+command-history=['r']
+device-aliases=['/org/freedesktop/UPower/devices/battery_BAT0:=SMP bq20z451']
+enabled-applets=['panel1:left:0:menu@cinnamon.org:0', 'panel1:left:1:separator@cinnamon.org:1', 'panel1:left:2:grouped-window-list@cinnamon.org:2', 'panel1:right:0:systray@cinnamon.org:3', 'panel1:right:1:xapp-status@cinnamon.org:4', 'panel1:right:2:notifications@cinnamon.org:5', 'panel1:right:3:printers@cinnamon.org:6', 'panel1:right:4:removable-drives@cinnamon.org:7', 'panel1:right:5:keyboard@cinnamon.org:8', 'panel1:right:6:favorites@cinnamon.org:9', 'panel1:right:7:network@cinnamon.org:10', 'panel1:right:8:sound@cinnamon.org:11', 'panel1:right:9:power@cinnamon.org:12', 'panel1:right:10:calendar@cinnamon.org:13', 'panel1:right:11:cornerbar@cinnamon.org:14']
+next-applet-id=15
+panel-edit-mode=false
+panel-zone-symbolic-icon-sizes='[{"panelId": 1, "left": 28, "center": 28, "right": 16}]'
+panels-autohide=['1:true']
+panels-enabled=['1:0:left']
+panels-height=['1:43']
+
+[cinnamon-session]
+suspend-then-hibernate=true
+
+[desktop/a11y/magnifier]
+mag-factor=1.3310000000000004
+
+[desktop/background]
+picture-options='zoom'
+picture-uri='file:///srv/share/wallpapers/IMG_1163-3.JPG'
+
+[desktop/background/slideshow]
+delay=15
+image-source='directory:///srv/share/wallpapers'
+random-order=true
+slideshow-enabled=false
+
+[desktop/input-sources]
+sources=[('xkb', 'us')]
+
+[desktop/interface]
+clock-show-date=false
+cursor-blink-time=1200
+cursor-size=5
+cursor-theme='Bibata-Modern-Classic'
+gtk-theme='Mint-Y-Dark-Purple'
+icon-theme='Mint-Y-Purple'
+
+[desktop/keybindings/wm]
+maximize=@as []
+toggle-maximized=['<Alt>F10', '<Primary>Return']
+
+[desktop/media-handling]
+autorun-x-content-ignore=['x-content/image-dcf']
+autorun-x-content-open-folder=@as []
+autorun-x-content-start-app=['x-content/unix-software', 'x-content/image-dcf']
+
+[desktop/peripherals/keyboard]
+delay=uint32 500
+repeat-interval=uint32 30
+
+[desktop/peripherals/mouse]
+accel-profile='adaptive'
+double-click=738
+drag-threshold=8
+locate-pointer=false
+middle-click-emulation=true
+natural-scroll=true
+speed=0.064618644067796716
+
+[desktop/peripherals/touchpad]
+click-method='fingers'
+natural-scroll=false
+speed=0.0
+
+[desktop/screensaver]
+layout-group=0
+
+[desktop/sound]
+event-sounds=false
+
+[desktop/wm/preferences]
+min-window-opacity=30
+
+[gestures]
+enabled=true
+pinch-in-3=''
+pinch-percent-threshold=uint32 40
+swipe-down-2='PUSH_TILE_DOWN::end'
+swipe-down-3='TOGGLE_OVERVIEW::end'
+swipe-down-4='VOLUME_DOWN::end'
+swipe-left-2='PUSH_TILE_LEFT::::end'
+swipe-left-3='WORKSPACE_NEXT::end'
+swipe-left-4='WINDOW_WORKSPACE_PREVIOUS::end'
+swipe-percent-threshold=uint32 60
+swipe-right-2='PUSH_TILE_RIGHT::end'
+swipe-right-3='WORKSPACE_PREVIOUS::end'
+swipe-right-4='WINDOW_WORKSPACE_NEXT::end'
+swipe-up-2='PUSH_TILE_UP::end'
+swipe-up-3='TOGGLE_EXPO::end'
+swipe-up-4='VOLUME_UP::end'
+tap-3='MEDIA_PLAY_PAUSE::end'
+
+[muffin]
+draggable-border-width=10
+
+[settings-daemon/plugins/color]
+night-light-last-coordinates=(41.850000000000001, -87.650000000000006)
+
+[settings-daemon/plugins/power]
+lid-close-ac-action='suspend'
+lid-close-battery-action='suspend'
+sleep-display-ac=1800
+sleep-display-battery=1800
+sleep-inactive-ac-timeout=0
+sleep-inactive-battery-timeout=0
+
+[sounds]
+notification-enabled=false
+switch-file='/usr/share/mint-artwork/sounds/switch.oga'
+tile-enabled=false
+tile-file='/usr/share/mint-artwork/sounds/unmaximize.oga'
+
+[theme]
+name='Mint-Y-Dark-Purple'

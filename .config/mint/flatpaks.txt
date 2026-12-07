@@ -1,0 +1,15 @@
+app.zen_browser.zen
+com.bitwarden.desktop
+com.discordapp.Discord
+com.github.joseexposito.touche
+com.github.tchx84.Flatseal
+com.helix_editor.Helix
+com.mojang.Minecraft
+com.onepassword.OnePassword
+com.slack.Slack
+com.tomjwatson.Emote
+md.obsidian.Obsidian
+org.videolan.VLC
+org.vinegarhq.Sober
+org.vinegarhq.Vinegar
+org.x.Warpinator
